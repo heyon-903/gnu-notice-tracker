@@ -1,5 +1,42 @@
 [
   {
+    "id": "6d3d61724c44558077b23a53a5f2c9f4",
+    "source": "nerum",
+    "title": "2026학년도 AI 이음 서포터즈(방학중 모집용)",
+    "org": "AI융합원",
+    "type": "오프라인(대면)",
+    "desc": "AI융합원 비교과프로그램 홍보 서포터즈",
+    "apply_period": "2026.12.01(화) ~ 2026.12.10(목)",
+    "edu_period": "2026.12.01(화) ~ 2026.12.10(목)",
+    "tags": [
+      "의사소통",
+      "도전정신",
+      "창의융합"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=6d3d61724c44558077b23a53a5f2c9f4&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-01T18:51:47.451932+00:00",
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
+  },
+  {
+    "id": "bc4dc3fd67d7d4f206668f373a497e39",
+    "source": "nerum",
+    "title": "[진로P] 2026년 동계「진로 캠프」",
+    "org": "대학일자리플러스센터",
+    "type": "오프라인(대면)",
+    "desc": "개인별 특성을 반영한 커리어 로드맵 수립",
+    "apply_period": "2026.12.01(화) ~ 2026.12.14(월)",
+    "edu_period": "2026.12.22(화) ~ 2026.12.23(수)",
+    "tags": [
+      "자기관리",
+      "도전정신",
+      "의사소통",
+      "문제해결"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=bc4dc3fd67d7d4f206668f373a497e39&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-01T18:51:47.451932+00:00",
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
+  },
+  {
     "id": "07bf07661f3fcad98d0e7033721a5fdd",
     "source": "nerum",
     "title": "2026 한문고전 경연대회(達成試)",
@@ -15,7 +52,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=07bf07661f3fcad98d0e7033721a5fdd&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-30T11:15:50.718458+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "53db4b8c808ec060f262b33808b0cb46",
@@ -32,24 +69,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=53db4b8c808ec060f262b33808b0cb46&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-30T11:15:50.718458+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
-  },
-  {
-    "id": "68c51a93ef6430ecc4315a107686a747",
-    "source": "nerum",
-    "title": "2026 GNU인권특강 : AI 시대, 내 권리는 어떻게 지킬까? : 일상에서 만나는 인권과 존엄",
-    "org": "인권센터",
-    "type": "오프라인(대면)",
-    "desc": "2026년 대학(원)생을 위한 인권특강 실시",
-    "apply_period": "2026.11.24(화) ~ 2026.12.01(화)",
-    "edu_period": "2026.12.01(화) ~ 2026.12.01(화)",
-    "tags": [
-      "시민정신",
-      "자기관리"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=68c51a93ef6430ecc4315a107686a747&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-11-30T11:15:50.718458+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "fa87863d4d20e8df18c2c18c0587ee41",
@@ -66,7 +86,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=fa87863d4d20e8df18c2c18c0587ee41&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "a06dd125f42a0e19d0d709fd348d1b32",
@@ -84,7 +104,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=a06dd125f42a0e19d0d709fd348d1b32&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-30T11:15:50.718458+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "af4b359b495c6407fd35bd0ac53000e3",
@@ -103,7 +123,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=af4b359b495c6407fd35bd0ac53000e3&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "3ff133cf7d6c2f0dbe8e86a79b3ab372",
@@ -122,7 +142,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=3ff133cf7d6c2f0dbe8e86a79b3ab372&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-26T10:35:19.404276+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "928805cdb68a64627c7dca828bb11f6b",
@@ -140,7 +160,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=928805cdb68a64627c7dca828bb11f6b&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "1d48311cea02f6f5b01afabdcf9acf11",
@@ -158,7 +178,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=1d48311cea02f6f5b01afabdcf9acf11&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "2d6ddfb6b9f10efa32bd843212e407c4",
@@ -176,7 +196,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=2d6ddfb6b9f10efa32bd843212e407c4&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "6eed921eddf6ddffc5c03cd1210b4f1b",
@@ -194,7 +214,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=6eed921eddf6ddffc5c03cd1210b4f1b&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "384517cb2c6c75b50695cc6f934feaa9",
@@ -212,7 +232,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=384517cb2c6c75b50695cc6f934feaa9&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "f9e6f502b4cf59fe36d971212049e41e",
@@ -230,7 +250,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=f9e6f502b4cf59fe36d971212049e41e&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "a860c4704fe5c39b3dc4dc0b24812cc3",
@@ -249,7 +269,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=a860c4704fe5c39b3dc4dc0b24812cc3&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-25T10:58:34.491898+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "80ee5357d57d91e1932fa66094d6461a",
@@ -268,7 +288,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=80ee5357d57d91e1932fa66094d6461a&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-25T10:58:34.491898+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "42f132243496a5eb406e2d7da91c1f64",
@@ -287,7 +307,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=42f132243496a5eb406e2d7da91c1f64&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-25T10:58:34.491898+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "768e0b7564bc35bd1bf1371f83461409",
@@ -306,7 +326,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=768e0b7564bc35bd1bf1371f83461409&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-24T12:09:08.339402+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
     "id": "2ded0e9577a8428b17440063b324bf43",
@@ -315,7 +335,7 @@
     "org": "지속가능발전센터",
     "type": "오프라인(대면)",
     "desc": "한국승강기안전공단 이사장님 특강 : 생명존중 리더십과 공공기관의 사회적 책임 실천",
-    "apply_period": "2026.11.25(수) ~ 2026.12.01(화)",
+    "apply_period": "2026.11.25(수) ~ 2026.12.02(수)",
     "edu_period": "2026.12.03(목) ~ 2026.12.03(목)",
     "tags": [
       "시민정신",
@@ -324,44 +344,24 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=2ded0e9577a8428b17440063b324bf43&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-25T10:58:34.491898+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   },
   {
-    "id": "a413208b38f3b3dcc1d59867c65ae34e",
+    "id": "0c9f6f79dd2516c84c2d8be9892d9cf1",
     "source": "nerum",
-    "title": "진로 심리상담 캠프(칠암캠퍼스)",
-    "org": "학생상담센터",
+    "title": "마케터를 위한 AI 업무 자동화 - 상권 분석부터 SNS 관리까지",
+    "org": "AI융합원",
     "type": "오프라인(대면)",
-    "desc": "심리와 진로탐색 프로그램을 통한 자기이해와 진로정체감 형성하도록 돕는 진로캠프",
-    "apply_period": "2026.11.24(화) ~ 2026.12.01(화)",
-    "edu_period": "2026.12.04(금) ~ 2026.12.04(금)",
+    "desc": "GNU AI Pioneer 온라인 특강 3차",
+    "apply_period": "2026.11.27(금) ~ 2026.12.31(목)",
+    "edu_period": "2026.11.27(금) ~ 2027.01.10(일)",
     "tags": [
-      "의사소통",
-      "자기관리",
+      "도전정신",
       "문제해결",
-      "시민정신"
+      "창의융합"
     ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=a413208b38f3b3dcc1d59867c65ae34e&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-11-24T12:09:08.339402+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
-  },
-  {
-    "id": "b3d409f620424e00fbef45b9fb8e7302",
-    "source": "nerum",
-    "title": "진로 심리상담 캠프(통영캠퍼스 재모집)",
-    "org": "학생상담센터",
-    "type": "오프라인(대면)",
-    "desc": "심리와 진로탐색 프로그램을 통한 자기이해와 진로정체감 형성하도록 돕는 진로캠프",
-    "apply_period": "2026.11.24(화) ~ 2026.11.30(월)",
-    "edu_period": "2026.12.03(목) ~ 2026.12.03(목)",
-    "tags": [
-      "의사소통",
-      "자기관리",
-      "문제해결",
-      "시민정신"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=b3d409f620424e00fbef45b9fb8e7302&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-11-24T12:09:08.339402+00:00",
-    "fetched_at": "2026-11-30T11:15:50.718458+00:00"
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=0c9f6f79dd2516c84c2d8be9892d9cf1&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-01T18:51:47.451932+00:00",
+    "fetched_at": "2026-12-01T18:51:47.451932+00:00"
   }
 ]
