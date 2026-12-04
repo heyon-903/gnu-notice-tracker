@@ -1,5 +1,79 @@
 [
   {
+    "id": "2363e6a46471cddb09fe10a53d4673a5",
+    "source": "nerum",
+    "title": "2026학년도 마음건강 특강 2차 - 나를 돌보고 다시 일어서는 연습",
+    "org": "학생상담센터",
+    "type": "온라인(비대면)",
+    "desc": "2026학년도 마음건강 특강 2차 - 나를 돌보고 다시 일어서는 연습",
+    "apply_period": "2026.12.04(금) ~ 2026.12.17(목)",
+    "edu_period": "2026.12.23(수) ~ 2026.12.23(수)",
+    "tags": [
+      "자기관리",
+      "문제해결",
+      "의사소통",
+      "시민정신"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=2363e6a46471cddb09fe10a53d4673a5&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-04T02:56:41.838371+00:00",
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
+  },
+  {
+    "id": "e2dfcc7c43a1de9d6ed0266891c54b8b",
+    "source": "nerum",
+    "title": "칠암캠퍼스 집단상담: 2026학년도 12월 진로JUMP 집단상담(화요일 13:00 / 3주간 )",
+    "org": "학생상담센터",
+    "type": "오프라인(대면)",
+    "desc": "자기이해와 진로탐색을 통해 자신에게 맞는 진로 방향 설정 및 주도적인 진로 설계 역량을 함양",
+    "apply_period": "2026.12.03(목) ~ 2026.12.21(월)",
+    "edu_period": "2026.12.22(화) ~ 2027.01.12(화)",
+    "tags": [
+      "의사소통",
+      "시민정신",
+      "문제해결",
+      "자기관리"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=e2dfcc7c43a1de9d6ed0266891c54b8b&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-04T02:56:41.838371+00:00",
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
+  },
+  {
+    "id": "a11b5fd7a23d70bc1b820f519a3ce90b",
+    "source": "nerum",
+    "title": "칠암캠퍼스 집단상담: 2026학년도 12월 대인관계 소통향상 집단상담(화·수요일 10:00 / 5주간 )",
+    "org": "학생상담센터",
+    "type": "오프라인(대면)",
+    "desc": "관계에서 느끼는 불안을 회피하기보다 그것을 수용하고 자신의 가치에 따른 행동 학습으로 건강한 대인관계 형성",
+    "apply_period": "2026.12.03(목) ~ 2026.12.21(월)",
+    "edu_period": "2026.12.22(화) ~ 2027.01.05(화)",
+    "tags": [
+      "의사소통",
+      "시민정신",
+      "문제해결",
+      "자기관리"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=a11b5fd7a23d70bc1b820f519a3ce90b&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-04T02:56:41.838371+00:00",
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
+  },
+  {
+    "id": "d7b68cfb62643d11b97ad6ffe986e52f",
+    "source": "nerum",
+    "title": "한일 COIL(Collaborative Online International Learning) 일본문학 프로젝트",
+    "org": "일어교육과",
+    "type": "온라인(비대면)",
+    "desc": "한일 COIL(Collaborative Online International Learning) 일본문학 프로젝트",
+    "apply_period": "2026.12.01(화) ~ 2026.12.10(목)",
+    "edu_period": "2026.12.09(수) ~ 2026.12.09(수)",
+    "tags": [
+      "창의융합",
+      "의사소통"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=d7b68cfb62643d11b97ad6ffe986e52f&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-04T02:56:41.838371+00:00",
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
+  },
+  {
     "id": "acc98f4bfbe1eb81b22d6ebeffe6eb69",
     "source": "nerum",
     "title": "GNU AI Pioneer 캠프 4차",
@@ -15,7 +89,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=acc98f4bfbe1eb81b22d6ebeffe6eb69&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-03T00:02:56.214103+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "d91e0c18dfeb55f89c6d60841f0c900e",
@@ -36,7 +110,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=d91e0c18dfeb55f89c6d60841f0c900e&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-03T00:02:56.214103+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "6d3d61724c44558077b23a53a5f2c9f4",
@@ -54,7 +128,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=6d3d61724c44558077b23a53a5f2c9f4&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-01T18:51:47.451932+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "bc4dc3fd67d7d4f206668f373a497e39",
@@ -73,7 +147,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=bc4dc3fd67d7d4f206668f373a497e39&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-01T18:51:47.451932+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "07bf07661f3fcad98d0e7033721a5fdd",
@@ -91,7 +165,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=07bf07661f3fcad98d0e7033721a5fdd&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-30T11:15:50.718458+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "c34dc8355675de44a07c52ff74e690a6",
@@ -110,7 +184,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=c34dc8355675de44a07c52ff74e690a6&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-03T00:02:56.214103+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "fa87863d4d20e8df18c2c18c0587ee41",
@@ -127,7 +201,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=fa87863d4d20e8df18c2c18c0587ee41&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "a06dd125f42a0e19d0d709fd348d1b32",
@@ -145,7 +219,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=a06dd125f42a0e19d0d709fd348d1b32&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-30T11:15:50.718458+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "3ff133cf7d6c2f0dbe8e86a79b3ab372",
@@ -164,7 +238,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=3ff133cf7d6c2f0dbe8e86a79b3ab372&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-26T10:35:19.404276+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "928805cdb68a64627c7dca828bb11f6b",
@@ -182,7 +256,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=928805cdb68a64627c7dca828bb11f6b&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "1d48311cea02f6f5b01afabdcf9acf11",
@@ -200,7 +274,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=1d48311cea02f6f5b01afabdcf9acf11&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "2d6ddfb6b9f10efa32bd843212e407c4",
@@ -218,7 +292,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=2d6ddfb6b9f10efa32bd843212e407c4&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "6eed921eddf6ddffc5c03cd1210b4f1b",
@@ -236,7 +310,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=6eed921eddf6ddffc5c03cd1210b4f1b&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "384517cb2c6c75b50695cc6f934feaa9",
@@ -254,7 +328,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=384517cb2c6c75b50695cc6f934feaa9&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "f9e6f502b4cf59fe36d971212049e41e",
@@ -272,7 +346,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=f9e6f502b4cf59fe36d971212049e41e&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-27T10:38:34.251856+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   },
   {
     "id": "768e0b7564bc35bd1bf1371f83461409",
@@ -291,76 +365,6 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=768e0b7564bc35bd1bf1371f83461409&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-11-24T12:09:08.339402+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
-  },
-  {
-    "id": "0c9f6f79dd2516c84c2d8be9892d9cf1",
-    "source": "nerum",
-    "title": "마케터를 위한 AI 업무 자동화 - 상권 분석부터 SNS 관리까지",
-    "org": "AI융합원",
-    "type": "오프라인(대면)",
-    "desc": "GNU AI Pioneer 온라인 특강 3차",
-    "apply_period": "2026.11.27(금) ~ 2026.12.31(목)",
-    "edu_period": "2026.11.27(금) ~ 2027.01.10(일)",
-    "tags": [
-      "도전정신",
-      "문제해결",
-      "창의융합"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=0c9f6f79dd2516c84c2d8be9892d9cf1&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-01T18:51:47.451932+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
-  },
-  {
-    "id": "f83806573e0cc4143078012261c511df",
-    "source": "nerum",
-    "title": "AI 실전 프롬프트로 끝내는 유튜브 기획",
-    "org": "AI융합원",
-    "type": "오프라인(대면)",
-    "desc": "GNU AI Pioneer 온라인 특강 3차",
-    "apply_period": "2026.11.27(금) ~ 2026.12.31(목)",
-    "edu_period": "2026.11.27(금) ~ 2027.01.10(일)",
-    "tags": [
-      "도전정신",
-      "문제해결",
-      "창의융합"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=f83806573e0cc4143078012261c511df&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-03T00:02:56.214103+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
-  },
-  {
-    "id": "314ee9e8b71211f73cf00659dac95a88",
-    "source": "nerum",
-    "title": "문서 작성을 위한 AI 프롬프트 문해력",
-    "org": "AI융합원",
-    "type": "오프라인(대면)",
-    "desc": "GNU AI Pioneer 온라인 특강 3차",
-    "apply_period": "2026.11.27(금) ~ 2026.12.31(목)",
-    "edu_period": "2026.11.27(금) ~ 2027.01.10(일)",
-    "tags": [
-      "도전정신",
-      "문제해결",
-      "창의융합"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=314ee9e8b71211f73cf00659dac95a88&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-03T00:02:56.214103+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
-  },
-  {
-    "id": "1eae56ccca17d9938cb50117b8b29786",
-    "source": "nerum",
-    "title": "구.경남과학기술대학교 비교과인증(JLPT 10점)원본제출 필요",
-    "org": "교육과정과",
-    "type": "온라인(비대면)",
-    "desc": "구.경남과학기술대학교 비교과인증",
-    "apply_period": "2026.11.23(월) ~ 2027.01.08(금)",
-    "edu_period": "2026.11.23(월) ~ 2027.01.08(금)",
-    "tags": [
-      "시민정신"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=1eae56ccca17d9938cb50117b8b29786&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-03T00:02:56.214103+00:00",
-    "fetched_at": "2026-12-03T00:02:56.214103+00:00"
+    "fetched_at": "2026-12-04T02:56:41.838371+00:00"
   }
 ]
