@@ -1,5 +1,45 @@
 [
   {
+    "id": "d96d06c3d8b41e32550ae85874e5f582",
+    "source": "nerum",
+    "title": "글로컬테크아카데미 2기",
+    "org": "글로컬대학사업단",
+    "type": "오프라인(대면)",
+    "desc": "항공기계·항공전자 실습 중심의 4주 합숙 교육과 경남 우주항공·방산 기업 채용 연계",
+    "apply_period": "2026.12.11(금) ~ 2026.12.29(화)",
+    "edu_period": "2027.01.04(월) ~ 2027.01.29(금)",
+    "tags": [
+      "도전정신",
+      "의사소통",
+      "창의융합",
+      "문제해결",
+      "시민정신",
+      "자기관리"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=d96d06c3d8b41e32550ae85874e5f582&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-11T17:48:06.518253+00:00",
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
+  },
+  {
+    "id": "aa6058edcfd633a71e850bb1062e2775",
+    "source": "nerum",
+    "title": "자기동기강화 집단(동계)_월19시",
+    "org": "학생상담센터",
+    "type": "온라인(비대면)",
+    "desc": "자기동기강화 집단(동계)_월19시",
+    "apply_period": "2026.12.11(금) ~ 2026.12.24(목)",
+    "edu_period": "2026.12.28(월) ~ 2027.01.18(월)",
+    "tags": [
+      "자기관리",
+      "의사소통",
+      "도전정신",
+      "문제해결"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=aa6058edcfd633a71e850bb1062e2775&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-11T17:48:06.518253+00:00",
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
+  },
+  {
     "id": "da4dd8fce21d04ed752ffbe01eaa6199",
     "source": "nerum",
     "title": "2026학년도 동계 대인관계소통향상 집단상담(B)_플친맺기(14시_ 5일 집중, 가좌캠)",
@@ -16,7 +56,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=da4dd8fce21d04ed752ffbe01eaa6199&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-10T16:33:04.387333+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "45d548f6b3c178dbf25faeff0885bd4e",
@@ -35,7 +75,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=45d548f6b3c178dbf25faeff0885bd4e&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-10T16:33:04.387333+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "3eaea6825683ac0014ab4fd80a82fa14",
@@ -54,28 +94,28 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=3eaea6825683ac0014ab4fd80a82fa14&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-10T16:33:04.387333+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
-    "id": "de174313ca295707b10a33bafa660b90",
+    "id": "8349160c20c990bb036f80c0341a26ec",
     "source": "nerum",
-    "title": "글로컬테크아카데미 2기",
+    "title": "(온라인 특강) 반도체 소부장 기초(1~3차시)",
     "org": "글로컬대학사업단",
-    "type": "오프라인(대면)",
-    "desc": "4주간의 합숙 교육으로 항공기계·항공전자를 배우고 지역기업 채용에 도전하는 과정",
-    "apply_period": "2026.12.10(목) ~ 2026.12.29(화)",
-    "edu_period": "2027.01.04(월) ~ 2027.01.29(금)",
+    "type": "온라인(비대면)",
+    "desc": "웨이퍼와 포토레지스트부터 정전척과 샤워헤드까지, 반도체 제조에 쓰이는 소재와 부품의 역할을 배우는 온라인 특강입니다.",
+    "apply_period": "2026.12.11(금) ~ 2026.12.31(목)",
+    "edu_period": "2027.01.01(금) ~ 2027.01.31(일)",
     "tags": [
-      "도전정신",
-      "의사소통",
       "창의융합",
-      "문제해결",
       "시민정신",
-      "자기관리"
+      "문제해결",
+      "도전정신",
+      "자기관리",
+      "의사소통"
     ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=de174313ca295707b10a33bafa660b90&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-10T16:33:04.387333+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=8349160c20c990bb036f80c0341a26ec&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-11T17:48:06.518253+00:00",
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "f0eb1b942b5ba1deca05e3b9b389aaad",
@@ -94,7 +134,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=f0eb1b942b5ba1deca05e3b9b389aaad&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-10T16:33:04.387333+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "b3f4722f8ac042a8bbabb31bf93f9c63",
@@ -113,7 +153,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=b3f4722f8ac042a8bbabb31bf93f9c63&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "69f9144f12811ef4a1c946860965130f",
@@ -134,7 +174,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=69f9144f12811ef4a1c946860965130f&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-10T16:33:04.387333+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "81849fa1f81184233629cd3f709450ed",
@@ -153,17 +193,17 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=81849fa1f81184233629cd3f709450ed&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "4d1d6ca5d48d96ff42c928c5abafa131",
     "source": "nerum",
-    "title": "자기동기강화 집단(동계)_목10시",
+    "title": "자기동기강화 집단(동계)_수19시",
     "org": "학생상담센터",
     "type": "온라인(비대면)",
-    "desc": "자기동기강화 집단(동계)_목10시",
+    "desc": "자기동기강화 집단(동계)_수19시",
     "apply_period": "2026.12.09(수) ~ 2026.12.28(월)",
-    "edu_period": "2026.12.31(목) ~ 2027.01.21(목)",
+    "edu_period": "2026.12.30(수) ~ 2027.01.20(수)",
     "tags": [
       "자기관리",
       "의사소통",
@@ -172,7 +212,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=4d1d6ca5d48d96ff42c928c5abafa131&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "85e0bdbea07712d41ba1390425b3d029",
@@ -191,7 +231,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=85e0bdbea07712d41ba1390425b3d029&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "c5e8b1fe4c09dfd5974fb11ac5c61267",
@@ -210,7 +250,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=c5e8b1fe4c09dfd5974fb11ac5c61267&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "65e305d481ffbbaf4c3224ef9516b246",
@@ -229,7 +269,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=65e305d481ffbbaf4c3224ef9516b246&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "dfd4398464a649438cb08af978b3ccbe",
@@ -248,15 +288,15 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=dfd4398464a649438cb08af978b3ccbe&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "522c34403fb0e55c76fc88a5991ec6cd",
     "source": "nerum",
-    "title": "자기동기강화 집단(동계)_화15시",
+    "title": "자기동기강화 집단(동계)_화17시",
     "org": "학생상담센터",
     "type": "온라인(비대면)",
-    "desc": "자기동기강화 집단(동계)_화15시",
+    "desc": "자기동기강화 집단(동계)_화17시",
     "apply_period": "2026.12.09(수) ~ 2026.12.27(일)",
     "edu_period": "2026.12.29(화) ~ 2027.01.19(화)",
     "tags": [
@@ -267,7 +307,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=522c34403fb0e55c76fc88a5991ec6cd&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "e452100d8e43ac89980990373893869d",
@@ -286,7 +326,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=e452100d8e43ac89980990373893869d&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "755b12981611ee9f686f5d2841938afe",
@@ -305,26 +345,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=755b12981611ee9f686f5d2841938afe&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
-  },
-  {
-    "id": "282f552ff4be9c7404b78f9054444f1c",
-    "source": "nerum",
-    "title": "[블랙리스트 해제] 2026년 「AI 성공취업 플랫폼」 활용법 2차 특강(비대면)",
-    "org": "대학일자리플러스센터",
-    "type": "온라인(비대면)",
-    "desc": "AI를 활용한 자기소개서 작성 방법 제시를 통해 취업스킬 역량 강화",
-    "apply_period": "2026.12.09(수) ~ 2026.12.24(목)",
-    "edu_period": "2026.12.29(화) ~ 2026.12.29(화)",
-    "tags": [
-      "문제해결",
-      "자기관리",
-      "도전정신",
-      "의사소통"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=282f552ff4be9c7404b78f9054444f1c&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-09T14:27:03.068027+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "9cc8b27253e8d6c45bad60a394979d21",
@@ -343,7 +364,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=9cc8b27253e8d6c45bad60a394979d21&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-08T12:56:18.636014+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   },
   {
     "id": "e2355e01cbec056906ceef21517f8bce",
@@ -362,27 +383,6 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=e2355e01cbec056906ceef21517f8bce&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-08T12:56:18.636014+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
-  },
-  {
-    "id": "399f4f81cbbfd8d515dfecf618479a63",
-    "source": "nerum",
-    "title": "크로스 캠퍼스(드론 촬영전문가 취득과정)",
-    "org": "글로컬대학사업단",
-    "type": "오프라인(대면)",
-    "desc": "마산대학교에서 드론 비행과 항공촬영, 영상편집을 실습하는 드론촬영전문가 2급 자격 연계 과정",
-    "apply_period": "2026.12.08(화) ~ 2026.12.18(금)",
-    "edu_period": "2026.12.22(화) ~ 2026.12.24(목)",
-    "tags": [
-      "도전정신",
-      "문제해결",
-      "자기관리",
-      "창의융합",
-      "의사소통",
-      "시민정신"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=399f4f81cbbfd8d515dfecf618479a63&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-08T12:56:18.636014+00:00",
-    "fetched_at": "2026-12-10T16:33:04.387333+00:00"
+    "fetched_at": "2026-12-11T17:48:06.518253+00:00"
   }
 ]
