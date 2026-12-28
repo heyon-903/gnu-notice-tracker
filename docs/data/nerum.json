@@ -1,11 +1,201 @@
 [
   {
-    "id": "2cb3fe40ce2cd6ed41b3ba69d46fb0d3",
+    "id": "d341f324f180fc5ec1e67556a41dd1f8",
     "source": "nerum",
-    "title": "2026학년도 학습 단체심리검사(MLST-II) 프로그램 8차",
+    "title": "[통영캠퍼스]2026학년도 진로 단체심리검사(Holland 직업적성검사) 프로그램",
     "org": "학생상담센터",
     "type": "온라인(비대면)",
-    "desc": "2026학년도 학습 단체심리검사(MLST-II) 프로그램 8차",
+    "desc": "[통영캠퍼스]2026학년도 진로 단체심리검사(Holland 직업적성검사) 프로그램",
+    "apply_period": "2026.12.28(월) ~ 2027.01.15(금)",
+    "edu_period": "2027.01.19(화) ~ 2027.01.19(화)",
+    "tags": [
+      "의사소통",
+      "자기관리",
+      "문제해결",
+      "시민정신"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=d341f324f180fc5ec1e67556a41dd1f8&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "f46e0792719e926a80f7131d92757843",
+    "source": "nerum",
+    "title": "[칠암캠퍼스]2026학년도 진로 단체심리검사(Holland 직업적성검사) 프로그램",
+    "org": "학생상담센터",
+    "type": "온라인(비대면)",
+    "desc": "[칠암캠퍼스]2026학년도 진로 단체심리검사(Holland 직업적성검사) 프로그램",
+    "apply_period": "2026.12.28(월) ~ 2027.01.14(목)",
+    "edu_period": "2027.01.18(월) ~ 2027.12.28(화)",
+    "tags": [
+      "의사소통",
+      "자기관리",
+      "문제해결",
+      "시민정신"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=f46e0792719e926a80f7131d92757843&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "0f8e75f5da584cc277c64078301866e8",
+    "source": "nerum",
+    "title": "진로상담 특강(3차)",
+    "org": "학생상담센터",
+    "type": "온라인(비대면)",
+    "desc": "진로상담 특강(3차)",
+    "apply_period": "2026.12.28(월) ~ 2027.01.13(수)",
+    "edu_period": "2027.01.14(목) ~ 2027.01.14(목)",
+    "tags": [
+      "자기관리",
+      "의사소통",
+      "문제해결",
+      "도전정신"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=0f8e75f5da584cc277c64078301866e8&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "6fca1a4cdcf159fd8e635c405701f809",
+    "source": "nerum",
+    "title": "2027 GNU 창업교육 릴레이: 온라인으로 함께하는 개척리더들을 위한 스타트업 여정 1회차",
+    "org": "기업가정신센터",
+    "type": "온라인(비대면)",
+    "desc": "창업 활동에 대한 전반적인 교육을 위한 전문가를 섭외하여 비대면 특강 진행",
+    "apply_period": "2026.12.28(월) ~ 2027.01.04(월)",
+    "edu_period": "2027.01.05(화) ~ 2027.01.05(화)",
+    "tags": [
+      "창의융합",
+      "도전정신",
+      "자기관리",
+      "문제해결"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=6fca1a4cdcf159fd8e635c405701f809&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "c81dbe7a5e010b0f47851d21e1a77dbd",
+    "source": "nerum",
+    "title": "[진로P] (재맞고)1월 취업특_비언어적 커뮤니케이션 이해",
+    "org": "대학일자리플러스센터",
+    "type": "온라인/오프라인(혼합)",
+    "desc": "면접과 직장생활에서 중요한 표정·시선·자세·행동 등 비언어적 표현을 이해하고 상황에 맞는 효과적인 의사소통 방법을 익힐 수 있다.",
+    "apply_period": "2026.12.28(월) ~ 2027.01.08(금)",
+    "edu_period": "2027.01.15(금) ~ 2027.01.15(금)",
+    "tags": [
+      "문제해결",
+      "자기관리",
+      "도전정신",
+      "의사소통"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=c81dbe7a5e010b0f47851d21e1a77dbd&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "d74382b0790abb9c0cce1ce24aa5cce1",
+    "source": "nerum",
+    "title": "[진로P] (재맞고)1월 진로특강_학교생활 계획법",
+    "org": "대학일자리플러스센터",
+    "type": "온라인/오프라인(혼합)",
+    "desc": "자신의 시간 사용 패턴과 우선순위를 점검하고 학기별 목표부터 일간·주간 실천 계획까지 체계적으로 관리하는 방법을 배울 수 있다.",
+    "apply_period": "2026.12.28(월) ~ 2027.01.08(금)",
+    "edu_period": "2027.01.15(금) ~ 2027.01.15(금)",
+    "tags": [
+      "자기관리",
+      "도전정신",
+      "의사소통",
+      "문제해결"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=d74382b0790abb9c0cce1ce24aa5cce1&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "96056a5eb1c36e1e42a7df573be84749",
+    "source": "nerum",
+    "title": "[진로P] (재맞고)1월 취업특강_ 취업 마인드셋",
+    "org": "대학일자리플러스센터",
+    "type": "온라인/오프라인(혼합)",
+    "desc": "취업 준비 과정에서 발생하는 불안과 스트레스를 관리하고 실패를 성장의 기회로 전환하여 흔들리지 않는 취업 마인드셋을 형성할 수 있다.",
+    "apply_period": "2026.12.28(월) ~ 2027.01.08(금)",
+    "edu_period": "2027.01.14(목) ~ 2027.01.14(목)",
+    "tags": [
+      "문제해결",
+      "자기관리",
+      "도전정신",
+      "의사소통"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=96056a5eb1c36e1e42a7df573be84749&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "147062ef67df031ddeb10497dbfb29d3",
+    "source": "nerum",
+    "title": "[진로P] (재맞고)1월 진로특강_진로인식 & 대학생활 방향 잡기",
+    "org": "대학일자리플러스센터",
+    "type": "온라인/오프라인(혼합)",
+    "desc": "자신의 흥미·적성·가치관을 탐색하고 전공과 다양한 대학생활 기회를 연결하여 나만의 진로 방향을 설정할 수 있다.",
+    "apply_period": "2026.12.28(월) ~ 2027.01.08(금)",
+    "edu_period": "2027.01.14(목) ~ 2027.01.14(목)",
+    "tags": [
+      "자기관리",
+      "도전정신",
+      "의사소통",
+      "문제해결"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=147062ef67df031ddeb10497dbfb29d3&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "c375c67b6a970bc1ccc973308ef141be",
+    "source": "nerum",
+    "title": "2026학년도 학습 단체심리검사(MLST-II) 프로그램 9차",
+    "org": "학생상담센터",
+    "type": "온라인(비대면)",
+    "desc": "2026학년도 학습 단체심리검사(MLST-II) 프로그램 9차",
+    "apply_period": "2026.12.28(월) ~ 2027.01.05(화)",
+    "edu_period": "2027.01.08(금) ~ 2027.01.08(금)",
+    "tags": [
+      "문제해결",
+      "자기관리",
+      "의사소통",
+      "시민정신"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=c375c67b6a970bc1ccc973308ef141be&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "7c57a8a8c50d2356fc5d7a2cbf9f7223",
+    "source": "nerum",
+    "title": "[중복신청 불가/신청(선발)용] 2026년 직무자격증 취득 대비반-하반기 3차 모집",
+    "org": "대학일자리플러스센터",
+    "type": "온라인(비대면)",
+    "desc": "취업 시 필요한 전공(직무) 자격증 취득을 위한 교육과정 무료 제공",
+    "apply_period": "2026.12.28(월) ~ 2027.01.17(일)",
+    "edu_period": "2027.01.06(수) ~ 2027.02.12(금)",
+    "tags": [
+      "문제해결",
+      "자기관리",
+      "도전정신",
+      "의사소통"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=7c57a8a8c50d2356fc5d7a2cbf9f7223&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+  },
+  {
+    "id": "2cb3fe40ce2cd6ed41b3ba69d46fb0d3",
+    "source": "nerum",
+    "title": "2026학년도 학습 단체심리검사(MLST-II) 프로그램 8차(학점화 소급적용예정)",
+    "org": "학생상담센터",
+    "type": "온라인(비대면)",
+    "desc": "2026학년도 학습 단체심리검사(MLST-II) 프로그램 8차(학점화 소급적용예정)",
     "apply_period": "2026.12.24(목) ~ 2027.01.04(월)",
     "edu_period": "2027.01.07(목) ~ 2027.01.07(목)",
     "tags": [
@@ -16,7 +206,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=2cb3fe40ce2cd6ed41b3ba69d46fb0d3&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-24T08:27:55.657944+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "94ccd78b84064340869e9497a0175aeb",
@@ -35,7 +225,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=94ccd78b84064340869e9497a0175aeb&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-24T08:27:55.657944+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "5e5f8b0a8ac4d88097bb14f594548625",
@@ -54,7 +244,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=5e5f8b0a8ac4d88097bb14f594548625&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "c8c47799a97de7dbffea5da2ac8624f7",
@@ -73,7 +263,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=c8c47799a97de7dbffea5da2ac8624f7&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "4573d15945feb97434af7ff2db5fb755",
@@ -94,7 +284,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=4573d15945feb97434af7ff2db5fb755&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "f74561d491d1045728922731dc43a25c",
@@ -115,7 +305,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=f74561d491d1045728922731dc43a25c&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "01883c87234879e5c87e322b918deb35",
@@ -136,7 +326,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=01883c87234879e5c87e322b918deb35&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "3d0c03e5e7ba241fabc88a72a3322af6",
@@ -157,7 +347,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=3d0c03e5e7ba241fabc88a72a3322af6&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "13af7d9712866f3cdb6ac4b03c9b0471",
@@ -178,7 +368,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=13af7d9712866f3cdb6ac4b03c9b0471&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   },
   {
     "id": "a19bd8b47818255b8be2fdd685228c00",
@@ -199,198 +389,6 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=a19bd8b47818255b8be2fdd685228c00&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "7b9c1b45b0602a5548ac79880ded39e3",
-    "source": "nerum",
-    "title": "★모집 종료/ 공학교육혁신센터 2026년 창의도전형 설계 기반 아이디어 경진대회",
-    "org": "공학교육혁신센터",
-    "type": "온라인/오프라인(혼합)",
-    "desc": "IoT가전 산업분야/ 산학협력형 등 아이디어 경진대회",
-    "apply_period": "2026.04.01(수) ~ 2026.12.28(월)",
-    "edu_period": "2026.05.01(금) ~ 2026.12.31(목)",
-    "tags": [
-      "창의융합",
-      "도전정신",
-      "의사소통",
-      "시민정신",
-      "자기관리",
-      "문제해결"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=7b9c1b45b0602a5548ac79880ded39e3&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "76297bc2db69eff0f930c1f5f137164b",
-    "source": "nerum",
-    "title": "진로 심리상담 캠프(통영캠퍼스 재모집)",
-    "org": "학생상담센터",
-    "type": "오프라인(대면)",
-    "desc": "심리와 진로탐색 프로그램을 통한 자기이해와 진로정체감 형성하도록 돕는 진로캠프",
-    "apply_period": "2026.12.22(화) ~ 2027.01.12(화)",
-    "edu_period": "2027.01.14(목) ~ 2027.01.14(목)",
-    "tags": [
-      "의사소통",
-      "자기관리",
-      "문제해결",
-      "시민정신"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=76297bc2db69eff0f930c1f5f137164b&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "4a0e6c5649d1ec1f90f0835c8faa65d3",
-    "source": "nerum",
-    "title": "진로 심리상담 캠프(통영캠퍼스 재모집)",
-    "org": "학생상담센터",
-    "type": "오프라인(대면)",
-    "desc": "심리와 진로탐색 프로그램을 통한 자기이해와 진로정체감 형성하도록 돕는 진로캠프",
-    "apply_period": "2026.12.22(화) ~ 2027.01.06(수)",
-    "edu_period": "2027.01.08(금) ~ 2027.01.08(금)",
-    "tags": [
-      "의사소통",
-      "자기관리",
-      "문제해결",
-      "시민정신"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=4a0e6c5649d1ec1f90f0835c8faa65d3&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "9228870f5e8ad065ea15886407da71c5",
-    "source": "nerum",
-    "title": "진로 심리상담 캠프(통영캠퍼스 재모집)",
-    "org": "학생상담센터",
-    "type": "오프라인(대면)",
-    "desc": "심리와 진로탐색 프로그램을 통한 자기이해와 진로정체감 형성하도록 돕는 진로캠프",
-    "apply_period": "2026.12.22(화) ~ 2027.01.05(화)",
-    "edu_period": "2027.01.07(목) ~ 2027.01.07(목)",
-    "tags": [
-      "의사소통",
-      "자기관리",
-      "문제해결",
-      "시민정신"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=9228870f5e8ad065ea15886407da71c5&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "fd1788d0bcf9d1bdc04a3359947d4287",
-    "source": "nerum",
-    "title": "진로상담 특강 3차",
-    "org": "학생상담센터",
-    "type": "온라인(비대면)",
-    "desc": "진로상담 특강 3차",
-    "apply_period": "2026.12.21(월) ~ 2027.01.19(화)",
-    "edu_period": "2027.01.21(목) ~ 2027.01.21(목)",
-    "tags": [
-      "자기관리",
-      "의사소통",
-      "문제해결",
-      "도전정신"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=fd1788d0bcf9d1bdc04a3359947d4287&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-21T08:34:07.545490+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "b70e0c6bf2fa09858ccbf7c582a02fac",
-    "source": "nerum",
-    "title": "★[진로P] 하반기 온라인 잡스쿨 5기 신청★(16종 과정 중 1개만 수강하셔도 됩니다.)",
-    "org": "대학일자리플러스센터",
-    "type": "온라인(비대면)",
-    "desc": "온라인 진로, 취업, 취업스킬, 미래신직업, 입사전후 소양 전 과정의 온라인 강의를 들을 수 있습니다.",
-    "apply_period": "2026.12.22(화) ~ 2027.02.10(수)",
-    "edu_period": "2027.01.01(금) ~ 2027.02.17(수)",
-    "tags": [
-      "자기관리",
-      "도전정신",
-      "의사소통",
-      "문제해결"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=b70e0c6bf2fa09858ccbf7c582a02fac&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "619a79268df0824cf162a37a1a251069",
-    "source": "nerum",
-    "title": "2026학년도 동계(1월) 대인관계소통향상 집단상담(D) (3일집중, 가좌캠)",
-    "org": "학생상담센터",
-    "type": "오프라인(대면)",
-    "desc": "내 마음도, 상대의 마음도 알아가는 소통 연습",
-    "apply_period": "2026.12.17(목) ~ 2027.01.11(월)",
-    "edu_period": "2027.01.13(수) ~ 2027.01.15(금)",
-    "tags": [
-      "의사소통",
-      "시민정신",
-      "문제해결",
-      "자기관리"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=619a79268df0824cf162a37a1a251069&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-18T07:52:35.946845+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "329334319b38e5746700261c87d28513",
-    "source": "nerum",
-    "title": "[비대면]2026학년도 동계(1월) 대인관계소통향상 집단상담(C) (매주 화_ 3주간, 가좌캠)",
-    "org": "학생상담센터",
-    "type": "온라인(비대면)",
-    "desc": "내 마음도, 상대의 마음도 알아가는 소통 연습",
-    "apply_period": "2026.12.17(목) ~ 2026.12.30(수)",
-    "edu_period": "2027.01.05(화) ~ 2027.01.19(화)",
-    "tags": [
-      "의사소통",
-      "시민정신",
-      "문제해결",
-      "자기관리"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=329334319b38e5746700261c87d28513&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-18T07:52:35.946845+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "d7e64ac527c29decfd132cf8ff0745a0",
-    "source": "nerum",
-    "title": "[비대면] 2026학년도 동계(1월) 자기성장 집단상담(화목_2주간, 가좌캠)",
-    "org": "학생상담센터",
-    "type": "온라인(비대면)",
-    "desc": "“나다움을 발견하고, 나답게 성장하기!”",
-    "apply_period": "2026.12.17(목) ~ 2026.12.30(수)",
-    "edu_period": "2027.01.05(화) ~ 2027.01.14(목)",
-    "tags": [
-      "의사소통",
-      "시민정신",
-      "문제해결",
-      "자기관리"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=d7e64ac527c29decfd132cf8ff0745a0&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-18T07:52:35.946845+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
-  },
-  {
-    "id": "86bfe039fe5c40021ff08f0ca963fb24",
-    "source": "nerum",
-    "title": "칠암캠퍼스:2026학년도 '나와 너를 이해하는 단체심리검사'(동일 검사 중복 참여 불가) - 1월 13일 MBTI(성격 검사)",
-    "org": "학생상담센터",
-    "type": "오프라인(대면)",
-    "desc": "칠암캠퍼스:2026학년도 '나와 너를 이해하는 단체심리검사'(동일 검사 중복 참여 불가) - 1월 13일 MBTI(성격 검사)",
-    "apply_period": "2026.12.17(목) ~ 2027.01.08(금)",
-    "edu_period": "2027.01.13(수) ~ 2027.01.13(수)",
-    "tags": [
-      "의사소통",
-      "자기관리",
-      "문제해결",
-      "시민정신"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=86bfe039fe5c40021ff08f0ca963fb24&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-17T08:11:00.743537+00:00",
-    "fetched_at": "2026-12-27T08:26:16.008134+00:00"
+    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
   }
 ]
