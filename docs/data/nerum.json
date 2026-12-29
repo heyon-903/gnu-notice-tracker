@@ -1,5 +1,65 @@
 [
   {
+    "id": "0c0947b9ab4b89ab30d725e5a83ce1d3",
+    "source": "nerum",
+    "title": "조경학과 전공 자격증 취득",
+    "org": "조경학과",
+    "type": "오프라인(대면)",
+    "desc": "조경학과 전공자격증(기사) 취득에 따른 포인트 지급",
+    "apply_period": "2026.12.29(화) ~ 2027.01.06(수)",
+    "edu_period": "2026.01.01(목) ~ 2027.01.06(수)",
+    "tags": [
+      "창의융합",
+      "의사소통",
+      "문제해결",
+      "도전정신",
+      "자기관리"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=0c0947b9ab4b89ab30d725e5a83ce1d3&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-29T09:14:47.118186+00:00",
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
+  },
+  {
+    "id": "6eda002dd6a446e311f68f0bf4143c18",
+    "source": "nerum",
+    "title": "조경학과 전공 관련 대회 수상",
+    "org": "조경학과",
+    "type": "오프라인(대면)",
+    "desc": "조경학과 전공 관련 대회 수상 결과 인증으로 포인트 지급",
+    "apply_period": "2026.12.29(화) ~ 2027.01.06(수)",
+    "edu_period": "2026.01.01(목) ~ 2027.01.06(수)",
+    "tags": [
+      "창의융합",
+      "문제해결",
+      "의사소통",
+      "시민정신",
+      "자기관리",
+      "도전정신"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=6eda002dd6a446e311f68f0bf4143c18&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-29T09:14:47.118186+00:00",
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
+  },
+  {
+    "id": "dedc089be454e84bf5fbeaef88d4dc6a",
+    "source": "nerum",
+    "title": "[앵커] 한국남동발전과 함께하는 동계「지역인재 양성 캠프」",
+    "org": "대학일자리플러스센터",
+    "type": "오프라인(대면)",
+    "desc": "한국남동발전 직무이해 및 교욱을 통한 공기업 취업 경쟁력 향상",
+    "apply_period": "2026.12.29(화) ~ 2027.01.13(수)",
+    "edu_period": "2027.01.27(수) ~ 2027.01.28(목)",
+    "tags": [
+      "자기관리",
+      "도전정신",
+      "의사소통",
+      "문제해결"
+    ],
+    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=dedc089be454e84bf5fbeaef88d4dc6a&paginationInfo.currentPageNo=1",
+    "first_seen_at": "2026-12-29T09:14:47.118186+00:00",
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
+  },
+  {
     "id": "d341f324f180fc5ec1e67556a41dd1f8",
     "source": "nerum",
     "title": "[통영캠퍼스]2026학년도 진로 단체심리검사(Holland 직업적성검사) 프로그램",
@@ -16,7 +76,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=d341f324f180fc5ec1e67556a41dd1f8&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "f46e0792719e926a80f7131d92757843",
@@ -35,7 +95,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=f46e0792719e926a80f7131d92757843&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "0f8e75f5da584cc277c64078301866e8",
@@ -54,7 +114,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=0f8e75f5da584cc277c64078301866e8&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "6fca1a4cdcf159fd8e635c405701f809",
@@ -73,7 +133,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=6fca1a4cdcf159fd8e635c405701f809&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "c81dbe7a5e010b0f47851d21e1a77dbd",
@@ -92,7 +152,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=c81dbe7a5e010b0f47851d21e1a77dbd&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "d74382b0790abb9c0cce1ce24aa5cce1",
@@ -111,7 +171,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=d74382b0790abb9c0cce1ce24aa5cce1&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "96056a5eb1c36e1e42a7df573be84749",
@@ -130,7 +190,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=96056a5eb1c36e1e42a7df573be84749&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "147062ef67df031ddeb10497dbfb29d3",
@@ -149,7 +209,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=147062ef67df031ddeb10497dbfb29d3&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "c375c67b6a970bc1ccc973308ef141be",
@@ -168,7 +228,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=c375c67b6a970bc1ccc973308ef141be&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "7c57a8a8c50d2356fc5d7a2cbf9f7223",
@@ -187,7 +247,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=7c57a8a8c50d2356fc5d7a2cbf9f7223&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-28T09:29:38.706460+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "2cb3fe40ce2cd6ed41b3ba69d46fb0d3",
@@ -206,7 +266,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=2cb3fe40ce2cd6ed41b3ba69d46fb0d3&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-24T08:27:55.657944+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "94ccd78b84064340869e9497a0175aeb",
@@ -225,7 +285,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=94ccd78b84064340869e9497a0175aeb&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-24T08:27:55.657944+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "5e5f8b0a8ac4d88097bb14f594548625",
@@ -244,7 +304,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=5e5f8b0a8ac4d88097bb14f594548625&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "c8c47799a97de7dbffea5da2ac8624f7",
@@ -263,7 +323,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=c8c47799a97de7dbffea5da2ac8624f7&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "4573d15945feb97434af7ff2db5fb755",
@@ -272,7 +332,7 @@
     "org": "공학교육혁신센터",
     "type": "오프라인(대면)",
     "desc": "AI, IoT, 스마트홈, 에너지 절감, 엣지디바이스, 스마트제어, HomeAssistant, ESG·탄소중립",
-    "apply_period": "2026.05.01(금) ~ 2026.12.28(월)",
+    "apply_period": "2026.05.01(금) ~ 2026.12.29(화)",
     "edu_period": "2026.06.22(월) ~ 2026.12.31(목)",
     "tags": [
       "창의융합",
@@ -284,7 +344,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=4573d15945feb97434af7ff2db5fb755&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "f74561d491d1045728922731dc43a25c",
@@ -293,7 +353,7 @@
     "org": "공학교육혁신센터",
     "type": "온라인(비대면)",
     "desc": "인공지능, 머신러닝, 에너지 데이터 분석 스마트제어, Python, AIoT",
-    "apply_period": "2026.06.22(월) ~ 2026.12.28(월)",
+    "apply_period": "2026.06.22(월) ~ 2026.12.29(화)",
     "edu_period": "2026.06.22(월) ~ 2026.12.31(목)",
     "tags": [
       "창의융합",
@@ -305,7 +365,7 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=f74561d491d1045728922731dc43a25c&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   },
   {
     "id": "01883c87234879e5c87e322b918deb35",
@@ -314,7 +374,7 @@
     "org": "공학교육혁신센터",
     "type": "온라인(비대면)",
     "desc": "IoT, 스마트홈, 센서제어, MQTT, ESP32, 스마트플러그, Home Assistant",
-    "apply_period": "2026.06.22(월) ~ 2026.12.28(월)",
+    "apply_period": "2026.06.22(월) ~ 2026.12.29(화)",
     "edu_period": "2026.06.22(월) ~ 2026.12.31(목)",
     "tags": [
       "창의융합",
@@ -326,69 +386,6 @@
     ],
     "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=01883c87234879e5c87e322b918deb35&paginationInfo.currentPageNo=1",
     "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
-  },
-  {
-    "id": "3d0c03e5e7ba241fabc88a72a3322af6",
-    "source": "nerum",
-    "title": "(★창의융합 공학동아리팀만 해당) 2026학년도 GNU ICEE 사업성과 공유확산 전시 및 경진대회",
-    "org": "공학교육혁신센터",
-    "type": "온라인(비대면)",
-    "desc": "웹기반 전시 및 비대면 경진대회",
-    "apply_period": "2026.12.21(월) ~ 2027.01.03(일)",
-    "edu_period": "2026.12.21(월) ~ 2027.01.31(일)",
-    "tags": [
-      "창의융합",
-      "도전정신",
-      "시민정신",
-      "자기관리",
-      "문제해결",
-      "의사소통"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=3d0c03e5e7ba241fabc88a72a3322af6&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
-  },
-  {
-    "id": "13af7d9712866f3cdb6ac4b03c9b0471",
-    "source": "nerum",
-    "title": "★모집종료/ (공학교육혁신센터) (다학제 캡스톤디자인 팀만 해당) 2026 IoTing Life: 융합 아이디어 경진대회",
-    "org": "공학교육혁신센터",
-    "type": "온라인(비대면)",
-    "desc": "2026 IoTing Life: 융합 아이디어 경진대회",
-    "apply_period": "2026.08.24(월) ~ 2026.12.28(월)",
-    "edu_period": "2026.08.24(월) ~ 2026.12.31(목)",
-    "tags": [
-      "창의융합",
-      "도전정신",
-      "시민정신",
-      "자기관리",
-      "문제해결",
-      "의사소통"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=13af7d9712866f3cdb6ac4b03c9b0471&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
-  },
-  {
-    "id": "a19bd8b47818255b8be2fdd685228c00",
-    "source": "nerum",
-    "title": "★모집종료/ (공학교육혁신센터) 2026년 GNU ICEE 창의융합 공학동아리",
-    "org": "공학교육혁신센터",
-    "type": "온라인/오프라인(혼합)",
-    "desc": "전공 단위 또는 융합형 동아리 활동 지원",
-    "apply_period": "2026.04.01(수) ~ 2026.12.28(월)",
-    "edu_period": "2026.05.01(금) ~ 2026.12.31(목)",
-    "tags": [
-      "창의융합",
-      "자기관리",
-      "도전정신",
-      "시민정신",
-      "문제해결",
-      "의사소통"
-    ],
-    "url": "https://nerum.gnu.ac.kr/ptfol/imng/icmpNsbjtPgm/findIcmpNsbjtPgmInfo.do?encSddpbSeq=a19bd8b47818255b8be2fdd685228c00&paginationInfo.currentPageNo=1",
-    "first_seen_at": "2026-12-22T08:35:46.540225+00:00",
-    "fetched_at": "2026-12-28T09:29:38.706460+00:00"
+    "fetched_at": "2026-12-29T09:14:47.118186+00:00"
   }
 ]
